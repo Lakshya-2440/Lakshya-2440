@@ -1,22 +1,22 @@
 {
   "username": "Lakshya-2440",
-  "generated_at": "2026-11-30T19:17:51Z",
+  "generated_at": "2026-12-02T02:38:46Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 795,
-  "active_days": 124,
+  "total_contributions": 807,
+  "active_days": 127,
   "avg_per_active_day": 6.4,
   "current_streak": {
-    "length": 21,
+    "length": 24,
     "start": "2026-11-09",
-    "end": "2026-11-29"
+    "end": "2026-12-02"
   },
   "longest_streak": {
-    "length": 21,
+    "length": 24,
     "start": "2026-11-09",
-    "end": "2026-11-29"
+    "end": "2026-12-02"
   },
   "best_day": {
     "date": "2026-11-22",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 357
+      "total": 361
+    },
+    {
+      "month": "2026-12",
+      "total": 8
     }
   ],
   "days": [
@@ -1889,7 +1893,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 5,
+      "count": 8,
       "level": 1
     },
     {
@@ -1904,8 +1908,18 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 2,
+      "level": 1
     }
   ]
 }
