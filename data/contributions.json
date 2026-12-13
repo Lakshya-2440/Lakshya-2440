@@ -1,22 +1,22 @@
 {
   "username": "Lakshya-2440",
-  "generated_at": "2026-12-12T22:15:30Z",
+  "generated_at": "2026-12-13T21:42:58Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 1007,
-  "active_days": 150,
-  "avg_per_active_day": 6.7,
+  "total_contributions": 1010,
+  "active_days": 147,
+  "avg_per_active_day": 6.9,
   "current_streak": {
-    "length": 34,
+    "length": 35,
     "start": "2026-11-09",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "longest_streak": {
-    "length": 34,
+    "length": 35,
     "start": "2026-11-09",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "best_day": {
     "date": "2026-11-22",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 20
+      "total": 7
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 100
+      "total": 116
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 5,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 1,
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 15,
+      "level": 2
     }
   ]
 }
